@@ -29,10 +29,6 @@ Technology should expand opportunity—not determine it.
 
 - 🎙️ [What Do You Need to Let Go Of to Move On Up?](https://rss.com/podcasts/black-liberationtech/1987358/), [No Homework Means DIY](https://rss.com/podcasts/black-liberationtech/1534919/), [PhD - I Did It Because I Can](https://rss.com/podcasts/black-liberationtech/1533962/) & [Reclaiming Power in the Age of AI](https://rss.com/podcasts/black-liberationtech/2258030/)
 
-- 🤖 [Janiyah GPT](https://github.com/JordanNuance/Janiyah-GPT)
-
-- 🌻 [Ami GPT](https://github.com/JordanNuance/Ami-GPT)
-
 - 📚 OERs: [Thriving Through Challenges](https://pressbooks.pub/thrivingthroughchallenges/), [Prompting Humanistic Thinking](https://github.com/JordanNuance/prompting-humanistic-thinking) & [Prompting Success](https://github.com/JordanNuance/prompting-success-generative-ai-teaching-research)
 
 - 📫 [LinkTr.ee](https://linktr.ee/jordannuance)
